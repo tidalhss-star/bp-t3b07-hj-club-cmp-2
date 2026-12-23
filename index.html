@@ -25,65 +25,7 @@
  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Serif+KR:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
 
  <!-- JSON-LD Structured Data -->
- <script type="application/ld+json">
- {
- "@context": "https://schema.org",
- "@graph": [
- {
- "@type": "LocalBusiness",
- "name": "합정 클럽 비교 가이드",
- "image": [],
- "description": "합정 지역의 클럽 정보를 분석하고 비용 구조를 비교하여 방문객이 합리적인 선택을 할 수 있도록 돕는 전문 가이드.",
- "address": {
- "@type": "PostalAddress",
- "streetAddress": "용산로 34 (합정동)",
- "addressLocality": "서울특별시 서대문구",
- "addressCountry": "대한민국"
- },
- "telephone": "",
- "areaServed": {
- "@type": "City",
- "name": "서대문구"
- }
- },
- {
- "@type": "FAQPage",
- "mainEntity": [
- {
- "@type": "Question",
- "name": "합정 클럽의 일반적인 비용 구성은 어떤부분이 있나요?",
- "acceptedAnswer": {
- "@type": "Answer",
- "text": "클럽 방문 비용은 입장료 (시설비), 음주 비용, 그리고 팁으로 크게 나뉩니다. 일부 장소는 시설비가 포함되어야 하고, 다른 곳은 별도 현금 결제가 필요할 수 있습니다. 또한 테이블 예약 여부에 따라 가격 정책이 달라질 수 있으므로 사전 확인이 필요합니다."
- }
- },
- {
- "@type": "Question",
- "name": "전화 없이 방문 가능한 합정 클럽은 어떻게 찾으면 되나요?",
- "acceptedAnswer": {
- "@type": "Answer",
- "text": "전화번호가 없는 곳은 대부분 예약 없이 직접 방문하거나, 특정 시간대 (오픈) 에 맞춰 방문하는 것이 일반적입니다. 하지만 혼잡한 시간은 미리 위치를 확인하고 도착하는 것이 좋습니다."
- }
- },
- {
- "@type": "Question",
- "name": "합정 클럽을 방문할 때 어떤 점을 주의해야 하나요?",
- "acceptedAnswer": {
- "@type": "Answer",
- "text": "공간 분위기와 음주 패턴, 그리고 최소 인원을 고려하여 선택하는 것이 중요합니다. 또한, 시설비나 팁 등 비용 항목이 명확히 구분되어 있는지 확인하면 예산을 통제하기 쉽습니다."
- }
- }
- ]
- },
- {
- "@type": "Person",
- "name": "로컬 가이드 김현우",
- "jobTitle": "Nightlife Analyst",
- "description": "합정 지역 nightlife 정보를 5년간 정리해온 로컬 가이드입니다."
- }
- ]
- }
- </script>
+ <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"합정 클럽의 일반적인 비용 구성은 어떤부분이 있나요?","acceptedAnswer":{"@type":"Answer","text":"클럽 방문 비용은 입장료 (시설비), 음주 비용, 그리고 팁으로 크게 나뉩니다. 일부 장소는 시설비가 포함되어야 하고, 다른 곳은 별도 현금 결제가 필요할 수 있습니다. 또한 테이블 예약 여부에 따라 가격 정책이 달라질 수 있으므로 사전 확인이 필요합니다."}},{"@type":"Question","name":"전화 없이 방문 가능한 합정 클럽은 어떻게 찾으면 되나요?","acceptedAnswer":{"@type":"Answer","text":"전화번호가 없는 곳은 대부분 예약 없이 직접 방문하거나, 특정 시간대 (오픈) 에 맞춰 방문하는 것이 일반적입니다. 하지만 혼잡한 시간은 미리 위치를 확인하고 도착하는 것이 좋습니다."}},{"@type":"Question","name":"합정 클럽을 방문할 때 어떤 점을 주의해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"공간 분위기와 음주 패턴, 그리고 최소 인원을 고려하여 선택하는 것이 중요합니다. 또한, 시설비나 팁 등 비용 항목이 명확히 구분되어 있는지 확인하면 예산을 통제하기 쉽습니다."}}]},{"@type":"Person","name":"로컬 가이드 김현우","jobTitle":"Nightlife Analyst","description":"합정 지역 nightlife 정보를 5년간 정리해온 로컬 가이드입니다."}]}</script>
 
  <style>
  /* CSS Variables */
@@ -350,14 +292,20 @@
  .section-title { font-size: 2.5rem; }
  }
  </style>
-</head>
-<body>
+<style data-post-index-reader-style="true">
+div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; position:fixed; right:16px; bottom:16px; z-index:1001; max-width:calc(100% - 32px); padding:0; text-align:right; }
+div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
+nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
+nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
+</style></head>
+<body><div data-post-index-navigation="true" aria-label="글 목록 안내"><a href="posts.html">글 목록</a></div>
 
  <div class="grid-container">
  
  <!-- Sidebar Navigation -->
  <aside class="sidebar-nav">
- <a href="#" class="nav-logo">합정 클럽 비교</a>
+ <a href="/" class="nav-logo">합정 클럽 비교</a>
  <ul class="nav-links">
  <li><a href="#intro">01. 선택 기준 분석</a></li>
  <li><a href="#cost-structure">02. 비용 구조 해설</a></li>
@@ -373,16 +321,27 @@
  <section class="hero-section" aria-label="Hero">
  <div class="hero-content">
  <span style="font-family: 'Cormorant Garamond', serif; font-style: italic; color: #dcd5ce;">Nightlife Analysis & Guide</span>
- <h1 class="hero-title">합정 클럽 비교<br><span style="color: var(--c-accent);">조건별 선택 가이드</span></h1>
+ <div class="hero-title" data-bpaas-demoted-h1="1">합정 클럽 비교<br><span style="color: var(--c-accent);">조건별 선택 가이드</span></div>
  <p class="hero-subtitle">단순한 가격 비교를 넘어, 예산을 통제할 수 있는 비용 구조와 방문 목적에 맞는 공간의 특성을 분석합니다.</p>
  </div>
  </section>
 
  <!-- Intro / Selection Criteria -->
  <article id="intro" class="section-block article-mix">
+<!-- bpaas-angle-batch-c1:start -->
+<section data-bpaas-angle="합정 클럽 비용 구조와 조건별 선택 기준">
+<h1>합정 클럽 비용 구조와 조건별 선택 기준</h1>
+<h2>합정 클럽 비용 구조는 어떤 조건으로 나눠 봐야 하나요?</h2>
+<p>합정 클럽 비용 구조는 기본 이용 조건과 별도 항목의 경계를 나눠 봐야 실제 부담이 보입니다. 인원과 시간 조건이 달라지면 유리한 선택도 바뀌므로 내 일정에 맞춰 다시 계산해 보는 편이 좋습니다.</p>
+<p>확인 기준: 기본과 별도 경계 나누기 · 인원 조건 반영하기 · 일정에 맞춰 다시 보기. 이 페이지는 t3-합정-클럽 클러스터 중에서도 합정 클럽 비용 구조와 조건별 선택 기준 각도만 다룹니다. 다음 단계로 <a href="https://maphoshirts.com/">마포 셔츠룸 가격 비교 원장은 문의 전에 무엇을 확인하게 하나요?</a>에서 다음 조건을 확정하세요. <a href="/posts/gemini-coverage-20260705-343.html">관련 글 보기</a>에서 같은 각도의 글을 이어 볼 수 있습니다.</p>
+<p>이 페이지가 다루는 대상은 합정 클럽 비교 가이드입니다.</p>
+<h2>자주 묻는 질문</h2><h3>합정 클럽의 일반적인 비용 구성은 어떤부분이 있나요?</h3><p>클럽 방문 비용은 입장료 (시설비), 음주 비용, 그리고 팁으로 크게 나뉩니다. 일부 장소는 시설비가 포함되어야 하고, 다른 곳은 별도 현금 결제가 필요할 수 있습니다. 또한 테이블 예약 여부에 따라 가격 정책이 달라질 수 있으므로 사전 확인이 필요합니다.</p><h3>전화 없이 방문 가능한 합정 클럽은 어떻게 찾으면 되나요?</h3><p>전화번호가 없는 곳은 대부분 예약 없이 직접 방문하거나, 특정 시간대 (오픈) 에 맞춰 방문하는 것이 일반적입니다. 하지만 혼잡한 시간은 미리 위치를 확인하고 도착하는 것이 좋습니다.</p><h3>합정 클럽을 방문할 때 어떤 점을 주의해야 하나요?</h3><p>공간 분위기와 음주 패턴, 그리고 최소 인원을 고려하여 선택하는 것이 중요합니다. 또한, 시설비나 팁 등 비용 항목이 명확히 구분되어 있는지 확인하면 예산을 통제하기 쉽습니다.</p>
+</section>
+<!-- bpaas-angle-batch-c1:end -->
+
  <header>
  <h2 class="section-title">선택 기준 분석</h2>
- <nav><a href="posts.html">글 목록</a></nav></header>
+ </header>
  <div class="content-card">
  <p><strong>합정 클럽 비교</strong>는 단순히 어느 곳이 가장 비싸거나 저렴한가를 넘어, 방문자의 예산과 기대하는 경험에 부합하는지를 판단할 수 있는 핵심 변수를 정의하는 작업입니다. 많은 분들이 '시설비'와 '음주 비용'만 파악하고 방문을 결정하지만, 실제 지출되는 금액은 이 두 가지 항목의 구성 비율에 따라 크게 달라집니다.</p>
  <p>특히 합정 지역은 좁은 공간에 다양한 성향의 클럽이 밀집해 있어, 동일한 키워드 (예: '합정 클럽') 로 검색해도 공간의 성격이 완전히 다릅니다. 어떤 곳은 음악과 춤이 중심이고, 또 다른 곳들은 대화와 분위기 조성을 위해 소음도를 낮춘다든가, 테이블 중심의 서비스를 제공하는 곳도 있습니다.</p>
